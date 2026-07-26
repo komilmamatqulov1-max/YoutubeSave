@@ -5,4 +5,4 @@ ADMINS = [7258610754]
 BOT_NAME = "YouTube Save"
 
 DB_NAME = "database.db"
-TOKEN = "8642947454:AAFgetGnZjdoqTy-kaVklRszTQ5wPHgrEUE"
+TOKEN = "8642947454:AAEx9lwPesP9_SJaPhy9e8NUPk2yyMoqxA4"
